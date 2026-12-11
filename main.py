@@ -1,22 +1,22 @@
-"""The cat collected rent in chin scratches; that is the whole entry.
+"""One percent battery, one small monk, one line of text.
 
-Kept under the tighter character cap of this contest.
+Maps, photos and pride are released before the charger icon appears.
 """
 
 from pathlib import Path
 
-SETUP = "Sorry I'm late; my cat sat on my keys, looked me dead in the eye, "
-PAYOFF = "and charged one minute of chin scratches as rent."
+FIRST_HALF = "At 1% my phone becomes a monk: it lets go of maps, photos and pride, "
+SECOND_HALF = "and spends its last breath showing me the charger icon."
 
 
-def cat_excuse() -> str:
-    return SETUP + PAYOFF
+def monk_line() -> str:
+    return FIRST_HALF + SECOND_HALF
 
 
 def run() -> None:
     target = Path("/output/entry.txt")
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(cat_excuse(), encoding="utf-8")
+    target.write_text(monk_line(), encoding="utf-8")
 
 
 if __name__ == "__main__":
